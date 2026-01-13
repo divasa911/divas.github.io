@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+:root{
+--bg:#0a192f;--bg2:#020c1b;--card:#112240;--accent:#64ffda;--text:#ccd6f6;--muted:#8892b0;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:linear-gradient(135deg,var(--bg2),var(--bg));color:var(--text)}
+a{text-decoration:none;color:inherit}
